@@ -18,7 +18,7 @@
 
 ---
 
-## 📊 Comparison
+## Comparison
 
 | Category           | AI-Assisted | Handwritten |
 |--------------------|-------------|-------------|
