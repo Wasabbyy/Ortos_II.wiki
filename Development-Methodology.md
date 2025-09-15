@@ -1,4 +1,4 @@
-# ⚙️ Development Methodology (Extreme Programming)
+# Development Methodology (Extreme Programming)
 
 This project uses **Extreme Programming (XP)**, adapted for solo development.  
 
