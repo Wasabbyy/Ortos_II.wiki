@@ -1,11 +1,11 @@
-# 🎮 Game Design & Features
+# Game Design & Features
 
 ## Features
-- ⚔️ **Real-Time Combat** – responsive controls, projectile-based combat.  
-- 💀 **Permadeath** – death resets the run, roguelike style.  
-- 🧱 **Custom Tile-Based Engine** – entity management, collision, physics coded in C++/OpenGL.  
-- 🔊 **Basic Audio System** – sound effects and background music (OpenAL/SDL_Mixer).  
-- 🎨 **Pixel Art Aesthetic** – retro-inspired visuals with clarity.  
+-  **Real-Time Combat** – responsive controls, projectile-based combat.  
+-  **Permadeath** – death resets the run, roguelike style.  
+-  **Custom Tile-Based Engine** – entity management, collision, physics coded in C++/OpenGL.  
+-  **Basic Audio System** – sound effects and background music (OpenAL/SDL_Mixer).  
+-  **Pixel Art Aesthetic** – retro-inspired visuals with clarity.  
 
 ---
 
