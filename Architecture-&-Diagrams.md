@@ -1,4 +1,4 @@
-# 🏗 Architecture & Diagrams
+# Architecture & Diagrams
 
 This section describes the game’s structure and provides UML-style diagrams.
 
