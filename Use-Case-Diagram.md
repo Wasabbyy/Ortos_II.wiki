@@ -1,4 +1,4 @@
-<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/0f27b976-5794-497b-ae74-408c50712193" />
+<img width="1129" height="434" alt="image" src="https://github.com/user-attachments/assets/7a52cbe9-c817-4019-b317-e15acdb8ea8a" />
 
 
 # Ortos II - Player Interaction Use Cases
