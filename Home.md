@@ -4,12 +4,12 @@ This project is the culmination of my Bachelor's thesis, where I designed and im
 
 The game is developed in **C++ and OpenGL**, blending **procedural generation**, **permadeath mechanics**, and **action-combat gameplay** into a replayable experience.  
 
-🎯 **Thesis Goal:**  
+ **Thesis Goal:**  
 To compare **AI-assisted development** vs **handwritten/manual development**, focusing on code quality, asset creation, and development speed.  
 
 ---
 
-## 📚 Wiki Contents
+## Wiki Contents
 - [Game Design & Features](Game-Design-&-Features)  
 - [Development Methodology](Development-Methodology)  
 - [Architecture & Diagrams](Architecture-&-Diagrams)  
